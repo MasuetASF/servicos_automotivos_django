@@ -1,0 +1,14 @@
+Comandos para um projeto DJANGO
+
+django-admin startproject servicos_automotivos_django 
+
+python manage.py createsuperuser 
+
+python manage.py startapp veiculos
+
+python manage.py runserver
+
+python manage.py makemigrations 
+
+
+python manage.py migrate
